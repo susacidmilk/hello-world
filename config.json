@@ -1,0 +1,16 @@
+{
+  "docs_dir": "data/docs",
+  "index_dir": "data/index",
+  "stopwords_file": "resources/stopwords.txt",
+  "metadata_file": "data/metadata.json",
+  "index_file": "data/index/index.json",
+  "max_results": 10,
+  "enable_logging": true,
+  "log_file": "logs/search.log",
+  "jieba_dict": null,
+  "preprocess": {
+    "remove_punctuation": true,
+    "lowercase": false,
+    "remove_numbers": false
+  }
+}
